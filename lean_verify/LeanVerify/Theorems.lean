@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms thunnus_bluefin_streamer_reentrancy_blocked
+#print axioms thunnus_bluefin_streamer_underpaid_rejected
+#print axioms thunnus_bluefin_streamer_zero_owner_rejected
+#print axioms thunnus_bluefin_streamer_mint_preserves_cap
+#print axioms thunnus_bluefin_streamer_mint_conserves_supply_diff
+end LeanVerify
